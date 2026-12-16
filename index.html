@@ -35,13 +35,13 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 #hint{font-size:14px;color:var(--rose)}
 #line{font:400 clamp(21px,6vw,30px)/1.2 Yeseva,Georgia,serif;color:#b9717b;min-height:1.2em;text-wrap:balance}
 #line span{transition:color .12s}#line .on{color:#fff}
-#msg p{text-wrap:pretty}
-#msg{max-width:34em;display:grid;gap:12px}
+#msg p{text-wrap:pretty;margin:0 0 9pt}#msg p:last-child{margin:0}
+#msg{max-width:34em}
 @media(min-width:561px){#photo{height:clamp(300px,calc(100svh - 336px),133.34vw)}#panel{padding-block:116px 120px}}
 @media(min-width:820px){
- main{grid-template:100% / minmax(0,min(75vh,56vw)) minmax(0,1fr);height:100%}
- #photo{height:100%;min-height:560px}
- #panel{min-height:560px;gap:24px;padding-block:120px}
+ main{grid-template:auto / minmax(0,min(75vh,56vw)) minmax(0,1fr)}
+ #photo{position:sticky;top:0;height:100vh;height:100svh}
+ #panel{min-height:100vh;gap:24px;padding-block:128px 132px}
  #line{font-size:clamp(22px,2.4vw,32px)}
 }
 @media(prefers-reduced-motion:reduce){#line span{transition:none}}
@@ -54,7 +54,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
    <div id="idle"><button id="play"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 1.5v15L16.5 9z" fill="currentColor"/></svg><span id="lab">Wir singen für euch</span></button><p id="hint">Ton an und antippen</p></div>
    <div id="sing"><p id="line" aria-live="off"></p><button id="stop">Stopp</button></div>
   </div>
-  <div id="msg"><p>Ihr Lieben, wir hatten dieses Jahr alle viel zu tun. Es war bestimmt wichtig, nur weiß kaum noch jemand, was es war. An die Abende, an denen keiner auf die Uhr geschaut hat, erinnern wir uns dagegen genau.</p><p>Davon wünschen wir euch für 2027 mehr. Und falls die Zeit mal wieder knapp wird: Wir haben nachgezählt, es sind erneut 365 Tage. Einer davon wird doch für uns dabei sein.</p></div>
+  <div id="msg"><p>Ihr Lieben,</p><p>wieder einmal neigt sich das Jahr dem Ende entgegen. Wir alle hatten schöne und nicht so schöne Erlebnisse, mussten Rückschläge hinnehmen und Schicksalsschläge verkraften. Dortmund ist wieder kein Meister geworden, aber dafür hat Osnabrück den Aufstieg in die 2. Liga geschafft&nbsp;– mal wieder...</p><p>Für unsere Kinder dauert es bis Weihnachten immer eine Ewigkeit. Uns kommt es so vor, als sei gestern noch Sommer gewesen. Je älter wir werden, desto schneller scheint die Zeit zu vergehen. Dabei war das Jahr doch für uns alle gleich lang. Irgendetwas machen die Kinder offensichtlich besser als wir.</p><p>Für 2027 wünschen wir euch alles erdenklich Gute, Gesundheit und Zeit&nbsp;– Zeit mit den Menschen, die euch am Herzen liegen. Und ein bisschen Entschleunigung vom Stress des Alltags.</p><p>Uns allen wünschen wir viele Tage, die sich wieder so lang anfühlen wie früher&nbsp;– ohne sich Gedanken darüber zu machen, was morgen wohl kommt. Betrachten wir die Welt wieder mehr mit den Augen eines Kindes.</p><p>Auf 2027!</p><p>Sarah &amp; Stephan und Mia &amp; Ben</p></div>
  </section>
 </main>
 <script>{

@@ -168,7 +168,7 @@ void main(){
   vec2 id=floor(a),f=fract(a)-.5;float n=h(id+fj*17.),n2=h(id+fj*31.+5.);
   vec2 of=vec2(n-.5,n2-.5)*.62;float r=(.028+.04*h(id+9.))*(1.+.15*fj);
   fl+=(1.-smoothstep(r*.35,r*1.5,length(f-of)))*(.62+.38*n2)*step(.25,fract(n*9.1));}
- col=mix(col,vec3(1.,1.,1.),min(1.,fl)*snow*(1.-person));
+ col=mix(col,vec3(1.,1.,1.),min(1.,fl)*snow*(1.-person)*(1.-smoothstep(900.,1060.,p.y)));
  col=mix(col,ins.rgb,ins.a);
  gl_FragColor=vec4(col,1.);}`;
 const load=s=>new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=j;i.src=s});
